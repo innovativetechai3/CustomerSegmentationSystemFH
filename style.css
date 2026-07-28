@@ -1,0 +1,1096 @@
+
+/* ==========================================================
+   Customer Segmentation System
+   ========================================================== */
+/* ---------- Google Font ---------- */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+/* ---------- Global ---------- */
+html, body, [class*="css"]{
+    font-family:'Inter',sans-serif;
+}
+
+.block-container{
+    max-width:100% !important;
+    width:100% !important;
+
+    padding-top:0.75rem !important;
+    padding-bottom:1rem !important;
+
+    padding-left:1.5rem !important;
+    padding-right:1.5rem !important;
+}
+
+.stApp{
+    background:#F5F7FB;
+    margin:0 !important;
+    padding:0 !important;
+}
+
+/* ---------- Sidebar ---------- */
+[data-testid="stSidebar"]{
+    background:#1E3A8A;
+}
+
+[data-testid="stSidebar"] *{
+    color:white !important;
+}
+
+[data-testid="stSidebarNav"]{
+    padding-top:20px;
+}
+
+[data-testid="stAppViewContainer"]{
+    padding-top:0 !important;
+    margin-top:0 !important;
+}
+
+/* ---------- Header ---------- */
+.header{
+    background:#ffffff;
+    border-radius:20px;
+    padding:28px 35px;
+    border:1px solid #E5E7EB;
+    box-shadow:0 8px 22px rgba(0,0,0,.08);
+    display:flex;
+    align-items:stretch;/*center;*/
+    gap:28px;
+    margin-bottom:30px;
+}
+
+/* Logo */
+.header img{
+    width:200px;      /* Increase logo size */
+    height:auto;
+    object-fit:contain;
+}
+
+/* Main Title */
+.header h1{
+    margin:0;
+    font-size:58px;
+    font-weight:800;
+    color:#0F4C81;          /* Enterprise Blue */
+    line-height:1.1;
+}
+
+/* Subtitle */
+.header p{
+    margin-top:8px;
+    font-size:30px;
+    font-weight:500;
+    color:#475569;
+}
+/* =====================================
+   PROFILE HEADER
+===================================== */
+.profile-header{
+    background:linear-gradient(135deg,#1E3A8A,#2563EB);
+    border-radius:24px;
+    padding:40px;
+    color:white;
+    text-align:center;
+}
+
+.profile-header h2{
+    font-size:48px;      /* Increase title size */
+    font-weight:800;
+    margin-bottom:20px;
+}
+
+.profile-header p{
+    font-size:30px;      /* Increase paragraph size */
+    line-height:1.8;
+    max-width:1000px;
+    margin:auto;
+    color:#E2E8F0;
+}
+
+/* ---------- Home Hero ---------- */
+.hero{
+    background:linear-gradient(135deg,#1E3A8A,#2563EB);
+    border-radius:24px;
+    padding:70px;
+    color:white;
+    text-align:center;
+    box-shadow:0 14px 40px rgba(37,99,235,.25);
+    margin-bottom:35px;
+}
+
+.hero h2{
+    font-size:48px;
+    margin-bottom:20px;
+    font-weight:800;
+}
+
+.hero p{
+    font-size:30px;
+    line-height:1.8;
+    max-width:900px;
+    margin:auto;
+    color:#E2E8F0;
+}
+/*Here:
+
+display:block;
+width:fit-content;
+margin:35px auto 0;
+
+center the button horizontally.*/
+.hero-btn{
+    display:block;
+    width:fit-content;
+    margin:35px auto 0;
+    padding:16px 36px;
+    border-radius:40px;
+    background:white;
+    color:#1E3A8A;
+    font-weight:700;
+    font-size:24px;
+    text-decoration:none;
+}
+
+/* ---------- KPI Cards ---------- */
+.kpi-grid{
+    display:flex;
+    gap:22px;
+    flex-wrap:wrap;
+    justify-content:center;
+    margin:35px 0;
+}
+
+.kpi-card{
+    flex:1;
+    min-width:220px;
+    background:white;
+    border-radius:18px;
+    padding:28px;
+    border:1px solid #E5E7EB;
+    box-shadow:0 8px 22px rgba(0,0,0,.06);
+    text-align:center;
+}
+
+.kpi-card h3{
+    font-size:48px;
+    font-weight:800;
+    color:#1E3A8A;
+    margin:0;
+}
+
+.kpi-card span{
+    display:block;
+    margin-top:10px;
+    color:#64748B;
+    font-size:22px;
+    font-weight:600;
+}
+
+.feature-grid{
+    display:grid;
+    grid-template-columns:repeat(2,minmax(350px,550px));
+    justify-content:center;
+    gap:24px;
+}
+.feature-card{
+    background:white;
+    border:1px solid #E5E7EB;
+    text-align:justify;
+    border-radius:18px;
+    padding:26px;
+    box-shadow:0 8px 20px rgba(0,0,0,.05);
+}
+
+.feature-card h4{
+    margin-top:0;
+    color:#1E3A8A;
+}
+
+.feature-card p{
+    color:#64748B;
+    line-height:1.7;
+}
+
+/* =====================================
+   FORM LABELS
+===================================== */
+
+.stNumberInput label p,
+.stSelectbox label p,
+.stSlider label p{
+
+    font-size:26px !important;
+    font-weight:700 !important;
+    color:#1E3A8A !important;
+}
+
+/* =====================================
+   INPUT TEXT
+===================================== */
+
+div[data-testid="stNumberInput"] input{
+
+    font-size:22px !important;
+    font-weight:600 !important;
+}
+
+/* =====================================
+   SELECTBOX TEXT
+===================================== */
+
+div[data-testid="stSelectbox"] div[data-baseweb="select"]{
+
+    font-size:22px !important;
+    min-height:55px !important;
+}
+
+/* =====================================
+   SLIDER LABEL
+===================================== */
+
+div[data-testid="stSlider"] label p{
+
+    font-size:26px !important;
+    font-weight:700 !important;
+}
+
+/* ---------- Metrics ---------- */
+[data-testid="stMetric"]{
+    background:white;
+    border-radius:16px;
+    border:1px solid #E5E7EB;
+    padding:16px;
+}
+
+/* ---------- Footer ---------- */
+.footer{
+    text-align:center;
+    color:#64748B;
+    padding:30px;
+    margin-top:40px;
+}
+
+/* ---------- Responsive ---------- */
+@media(max-width:768px){
+    .hero{
+        padding:40px 24px;
+    }
+    .hero h2{
+        font-size:34px;
+    }
+    .hero p{
+        font-size:18px;
+    }
+}
+
+/*=====================================================
+CAPABILITY CARDS
+=====================================================*/
+
+.capability-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:25px;
+
+    margin:45px 0 70px 0;
+
+}
+
+.capability-card{
+
+    background:#ffffff;
+
+    border-radius:18px;
+
+    padding:35px 25px;
+
+    text-align:center;
+
+    box-shadow:0 8px 24px rgba(0,0,0,.08);
+
+    transition:all .30s ease;
+
+    border-top:4px solid transparent;
+
+}
+
+.capability-card:hover{
+
+    transform:translateY(-8px);
+
+    border-top:4px solid #2563EB;
+
+    box-shadow:0 18px 38px rgba(37,99,235,.18);
+
+}
+
+.capability-card .icon{
+
+    font-size:48px;
+
+    margin-bottom:18px;
+
+}
+
+.capability-card h3{
+
+    font-size:24px;
+
+    color:#1E3A8A;
+
+    font-weight:700;
+
+    margin-bottom:8px;
+
+}
+
+.capability-card p{
+
+    font-size:18px;
+
+    color:#475569;
+
+    margin:0;
+
+}
+
+/*=====================================================
+SECTION TITLE
+=====================================================*/
+
+.section-title{
+
+    text-align:center;
+
+    font-size:42px;
+
+    font-weight:800;
+
+    color:#1E3A8A;
+    margin:20px 0 12px 0;
+
+   /* margin:70px 0 45px 0;*/
+
+}
+
+.workflow{
+    max-width:700px;
+    margin:40px auto 70px;
+}
+.workflow-box{
+
+    width:100%;
+    max-width:650px;
+
+    margin:0 auto 18px auto;
+
+    background:#EFF6FF;
+
+    border:1px solid #BFDBFE;
+
+    border-left:5px solid #1E3A8A;
+
+    border-radius:12px;
+
+    padding:18px 22px;
+
+    font-size:24px;
+
+    font-weight:700;
+
+    color:#1E3A8A;
+
+    box-shadow:0 6px 16px rgba(0,0,0,.06);
+
+    transition:.25s;
+}
+
+.workflow-box:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 12px 28px rgba(30,58,138,.18);
+
+}
+
+.arrow{
+
+    text-align:center;
+
+    font-size:30px;
+
+    color:#2563EB;
+
+    margin:6px 0 14px;
+}
+
+/*=====================================================
+CALL TO ACTION
+=====================================================*/
+
+.cta{
+
+    background:linear-gradient(
+        135deg,
+        #0F172A,
+        #1E3A8A,
+        #2563EB
+    );
+
+    border-radius:24px;
+
+    padding:60px;
+
+    text-align:center;
+
+    color:white;
+
+    margin:80px 0 50px 0;
+
+    box-shadow:0 20px 45px rgba(30,58,138,.25);
+
+}
+
+.cta h2{
+
+    font-size:42px;
+
+    margin-bottom:20px;
+
+    font-weight:800;
+
+}
+
+.cta p{
+
+    font-size:22px;
+
+    color:#E2E8F0;
+
+    line-height:1.8;
+
+    max-width:850px;
+
+    margin:auto;
+
+}
+
+
+/* =====================================
+   STREAMLIT BUTTON
+===================================== */
+
+.stButton > button{
+    background:#2563EB !important;
+    color:white !important;
+    border:none !important;
+    border-radius:50px !important;
+    padding:16px 30px !important;
+    min-height:65px !important;
+    transition:.30s !important;
+}
+
+/* Increase button text */
+.stButton > button p,
+.stButton > button span{
+    font-size:30px !important;
+    font-weight:700 !important;
+    color:white !important;
+}
+
+.stButton > button:hover{
+    background:#1E40AF !important;
+    transform:translateY(-3px);
+    box-shadow:0 14px 30px rgba(37,99,235,.25);
+}
+div[data-testid="stButton"]{
+    display:flex;
+    justify-content:center;
+}
+
+/*=====================================================
+RESPONSIVE
+=====================================================*/
+
+@media (max-width:900px){
+
+    .capability-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+}
+
+@media (max-width:600px){
+
+    .capability-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .workflow-box{
+
+        width:100%;
+
+    }
+
+    .cta{
+
+        padding:40px 25px;
+
+    }
+
+    .cta h2{
+
+        font-size:30px;
+
+    }
+
+    .cta p{
+
+        font-size:18px;
+
+    }
+
+}
+
+/* ---------- Sidebar Width ---------- */
+
+[data-testid="stSidebar"]{
+    min-width:380px !important;
+    max-width:380px !important;
+}
+
+/* ===========================
+   Navigation Menu
+=========================== */
+
+/* Radio button container */
+div[role="radiogroup"]{
+    gap:12px;
+}
+
+/* Each navigation item */
+div[role="radiogroup"] label{
+    display:flex;
+    align-items:center;
+    padding:16px 20px;
+    margin-bottom:10px;
+    border-radius:14px;
+    cursor:pointer;
+    transition:.25s;
+}
+
+/* Navigation text + emoji */
+div[role="radiogroup"] label p,
+div[role="radiogroup"] label span{
+    font-size:24px !important;   /* Increase to 26px, 28px, etc. */
+    font-weight:700 !important;
+    color:white !important;
+    line-height:1.5 !important;
+}
+
+/* Selected item */
+div[role="radiogroup"] label[data-checked="true"]{
+    background:#2563EB !important;
+    border-left:5px solid white;
+    box-shadow:0 8px 20px rgba(37,99,235,.35);
+}
+
+/* Hover */
+div[role="radiogroup"] label:hover{
+    background:#1E293B;
+}
+
+/* Selected page */
+
+div[role="radiogroup"] label[data-checked="true"]{
+
+    background:#2563EB !important;
+
+    color:white !important;
+
+    box-shadow:0 6px 16px rgba(37,99,235,.35);
+
+    border-left:4px solid white;
+}
+
+
+/* Selected Item */
+div[role="radiogroup"] label[data-selected="true"]{
+    background:#2563EB !important;
+    color:white !important;
+}
+
+div[role="radiogroup"] label:hover{
+
+    background:#1E293B;
+
+}
+
+/*.benefit-card{
+    background:#F0FDF4;
+    border-left:5px solid #166534;
+    border:1px solid #BBF7D0;
+    border-radius:12px;
+    padding:18px 22px;
+    margin-bottom:16px;
+
+    font-size:24px;
+    font-weight:700;
+    color:#14532D;
+
+    box-shadow:0 4px 12px rgba(0,0,0,.06);
+    transition:.25s;
+}
+*/
+.benefit-card{
+    background:#F0FDF4;
+
+    border:1px solid #BBF7D0;
+    border-left:5px solid #166534;
+
+    border-radius:12px;
+
+    padding:18px 22px;
+    margin-bottom:16px;
+
+    font-size:24px;
+    font-weight:700;
+    color:#14532D;
+
+    box-shadow:0 4px 12px rgba(0,0,0,.06);
+    transition:.25s;
+}
+.benefit-card:hover{
+    transform:translateY(-3px);
+    box-shadow:0 10px 24px rgba(22,101,52,.15);
+}
+
+/* =====================================
+   FORM SECTION TITLE
+===================================== */
+
+.form-title{
+
+    font-size:30px;
+
+    font-weight:800;
+
+    color:#1E3A8A;
+
+    margin-bottom:20px;
+
+    border-bottom:3px solid #3B82F6;
+
+    padding-bottom:8px;
+}
+/* Selected value shown in Selectbox */
+
+div[data-testid="stSelectbox"] [data-baseweb="select"] span{
+    font-size:22px !important;
+    font-weight:600 !important;
+    color:#1E3A8A !important;
+}
+
+/* =====================================
+   STREAMLIT 1.59 SELECTBOX
+===================================== */
+
+/* Selected value (No / Yes) */
+div[data-testid="stSelectbox"] input{
+    font-size:22px !important;
+    font-weight:600 !important;
+    color:#1E3A8A !important;
+    min-height:55px !important;
+
+}
+
+/* Dropdown options */
+div[role="option"]{
+    font-size:22px !important;
+    font-weight:600 !important;
+}
+
+/* =====================================
+   SUCCESS CARD
+===================================== */
+
+.success-card{
+
+    background:#ECFDF5;
+
+    border-left:5px solid #166534;
+
+    border-radius:12px;
+
+    padding:18px 22px;
+
+    margin:20px 0;
+
+    font-size:24px;
+
+    font-weight:700;
+
+    color:#14532D;
+
+    box-shadow:0 4px 12px rgba(0,0,0,.06);
+
+}
+
+/* =====================================
+   RECOMMENDATION CARD
+===================================== */
+
+.recommendation-card{
+
+    background:#EFF6FF;
+
+    border:1px solid #BFDBFE;
+
+    border-left:5px solid #1E3A8A;   /* Dark blue left line */
+
+    border-radius:12px;
+
+    padding:18px 22px;
+
+    margin:15px 0;
+
+    font-size:22px;
+
+    font-weight:600;
+
+    color:#1E3A8A;
+
+    box-shadow:0 4px 12px rgba(0,0,0,.06);
+}
+
+/* =====================================
+   Analysis Info Box
+===================================== */
+
+.analysis-info{
+    background:#EFF6FF;
+    border:1px solid #BFDBFE;
+    border-left:5px solid #1E3A8A;   /* Dark blue left line */
+    border-radius:12px;
+    /*padding:18px 22px;*/
+    padding:18px 12px;
+    margin-top:15px;
+    margin-bottom:10px;
+
+    font-size:22px;
+    font-weight:600;
+    color:#1E3A8A;
+
+    box-shadow:0 4px 12px rgba(0,0,0,.06);
+}
+
+.success-card{
+
+    background:#F0FDF4;
+
+    border-left:4px solid #166534;
+
+    border:1px solid #BBF7D0;
+
+    border-radius:12px;
+
+    padding:18px 22px;
+
+    font-size:22px;
+
+    font-weight:600;
+
+    color:#14532D;
+
+    margin-bottom:20px;
+}
+.summary-title{
+    font-size:32px;
+    font-weight:800;
+    color:#1E3A8A;
+    margin-bottom:15px;
+}
+
+.summary-item{
+    font-size:26px;
+    font-weight:600;
+    color:#1F2937;
+    margin-bottom:10px;
+    line-height:1.6;
+}
+
+.summary-item span{
+    color:#1E3A8A;
+    font-weight:700;
+}
+
+/* =====================================
+   CUSTOM WARNING CARD
+===================================== */
+
+.warning-card{
+    display:flex;
+    align-items:center;
+    gap:16px;
+
+    background:#FEFCE8;
+    border:1px solid #FDE68A;
+    border-left:8px solid #CA8A04;   /* Thick dark yellow line */
+
+    border-radius:12px;
+    padding:18px 22px;
+    margin:20px 0;
+
+    box-shadow:0 4px 12px rgba(0,0,0,.06);
+}
+
+.warning-icon{
+    font-size:34px;      /* Bigger emoji */
+    line-height:1;
+}
+
+.warning-text{
+    font-size:24px;
+    font-weight:700;
+    color:#854D0E;
+}
+/* =====================================
+   SUCCESS MESSAGE (st.success)
+===================================== */
+
+/* Success box */
+div[data-testid="stAlert"]{
+    padding:18px 22px !important;
+    border-radius:12px !important;
+}
+
+/* Success message text */
+div[data-testid="stAlert"] p{
+    font-size:24px !important;
+    font-weight:700 !important;
+    line-height:1.6 !important;
+}
+/*
+.capability-text{
+    font-size:40px;
+    font-weight:600;
+    color:#475569;
+    margin:0;
+    text-align:center;
+}*/
+.page-title p{
+    font-size: 24px;      /* Increase as needed */
+    font-weight: 500;
+    color: #555;
+    line-height: 1.7;
+}
+
+/* ==============================
+   KPI Metric Cards
+============================== */
+
+/* Label (Income, Age, Education, Total Spending...) */
+[data-testid="stMetricLabel"] p {
+    font-size: 28px !important;
+    font-weight: 700 !important;
+    color: #1E3A8A !important;
+}
+
+/* Value ($48,000, 35, etc.) */
+[data-testid="stMetricValue"] div {
+    font-size: 28px !important;
+    font-weight: 800 !important;
+    color: #111827 !important;
+}
+
+/* ==========================
+   DataFrame Text
+========================== */
+
+/* Table body */
+[data-testid="stDataFrame"] td{
+    font-size:22px !important;
+    font-weight:600 !important;
+}
+
+/* Column headers */
+[data-testid="stDataFrame"] th{
+    font-size:24px !important;
+    font-weight:700 !important;
+    color:#1E3A8A !important;
+}
+
+/* Header text */
+[data-testid="stDataFrame"] thead th span{
+    font-size:24px !important;
+    font-weight:700 !important;
+}
+/* Prediction Result Card */
+.prediction-card{
+    background: linear-gradient(135deg, #047857, #34D399);/* Background color */
+    padding: 35px;
+    border-radius: 20px;
+    text-align: center;
+    margin-top: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* Segment Name (Budget Customer) */
+.prediction-card h2{
+    font-size: 42px;
+    font-weight: 800;
+    color: #FFFFFF;          /* Text color */
+    margin-bottom: 15px;
+}
+
+/* Description */
+.prediction-card p{
+    font-size: 22px;
+    color: #F1F5F9;          /* Light white/gray */
+    line-height: 1.8;
+    margin: 0;
+}
+.analysis-info{
+    background:#EFF6FF;
+    border:1px solid #BFDBFE;
+    border-left:6px solid #1E3A8A;
+    border-radius:12px;
+    padding:22px 26px;
+    box-shadow:0 4px 12px rgba(0,0,0,.06);
+}
+
+.analysis-info h3{
+    font-size:34px;
+    font-weight:800;
+    color:#1E3A8A;
+    margin-bottom:15px;
+}
+
+.analysis-info p{
+    font-size:24px;
+    line-height:1.8;
+    color:#334155;
+}
+
+.analysis-info h4{
+    font-size:30px;
+    font-weight:800;
+    color:#1E3A8A;
+    margin:20px 0 12px;
+}
+
+.analysis-info hr{
+    border:none;
+    border-top:1px solid #CBD5E1;
+    margin:20px 0;
+}
+
+/* Purchasing Behaviour Items */
+.purchase-item{
+    font-size:26px;          /* Overall text size */
+    font-weight:500;
+    color:#334155;
+    margin-bottom:14px;
+    line-height:1.8;
+}
+
+/* Labels */
+.purchase-item span{
+    font-size:28px;          /* Label size */
+    font-weight:800;
+    color:#1E3A8A;
+}
+.about-text{
+    font-size:24px;
+    line-height:1.8;
+    color:#1E3A8A;
+    background-color:#DFEBFB;
+
+    text-align:justify;
+
+    border-radius:20px;
+
+    padding:30px 40px;          /* Adds space inside the box */
+
+    margin:15px 0;              /* Space outside the box */
+
+    box-shadow:0 6px 18px rgba(0,0,0,0.08);
+
+    border:1px solid #C7DAF7;
+}
+
+/***********About Herro*/
+.about_hero{
+    background:linear-gradient(135deg,#1E3A8A,#2563EB);
+    border-radius:24px;
+    padding:70px;
+    color:white;
+    box-shadow:0 14px 40px rgba(37,99,235,.25);
+    margin-bottom:35px;
+}
+
+.about_hero h2{
+    font-size:48px;
+    margin-bottom:20px;
+    font-weight:800;
+    text-align:center;      /* Keep heading centered */
+}
+
+.about_hero p{
+    font-size:30px;
+    line-height:1.8;
+    color:#E2E8F0;
+    text-align:justify;     /* Justify text */
+    max-width:none;         /* Remove width restriction */
+    width:100%;
+    margin:0;
+}
+/* =====================================================
+INFO BOX
+===================================================== */
+
+div[data-testid="stAlert"]{
+    border-radius:40px !important;
+}
+.challenge-card{
+    background:#FFF8E6;
+    border-left:8px solid #F59E0B;
+    border-radius:22px;
+    padding:30px 35px;
+    margin:20px 0;
+
+    box-shadow:0 8px 24px rgba(0,0,0,0.08);
+}
+
+.challenge-card h3{
+    color:#92400E;
+    font-size:30px;
+    margin-bottom:20px;
+}
+
+.challenge-card p{
+    color:#7C2D12;
+    font-size:22px;
+    line-height:1.8;
+    text-align:justify;
+}
+
+/* Success Boxes */
+div[data-baseweb="notification"]{
+    border-radius:40px !important;
+    padding:18px 22px !important;
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+}
+/* Section Titles */
+.section-title{
+    font-size:36px;
+    font-weight:700;
+    text-align:center;
+    margin:20px 0;
+}
